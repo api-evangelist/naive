@@ -64,5 +64,151 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Naïve is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://usenaive.ai
+Naïve is an autonomous‑company platform that lets users build and run AI‑agent‑driven businesses. The public site presents product studios, AI‑generated content tools, and a managed‑agents infrastructure. It offers APIs, SDKs, and primitives for developers to integrate the platform, with documentation, pricing, and support pages publicly accessible.
+
+**Areas:** SaaS · Mobile App · Game Development · Video Clipping · AI Agents · Platform
+
+## Naïve on APIs.io
+
+Everything profiled for Naïve is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/naive/](https://apis.io/providers/naive/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Naïve API](https://apis.io/apis/naive/na-ve/) — API reference for Naïve platform, covering endpoints for AI agents, primitives, and integrations.
+- [Naïve API](https://apis.io/apis/naive/naive-api/) — Naïve API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-23); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Naive Webhooks](https://apis.io/asyncapis/naive/naive-webhooks/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetV1WebhooksIdDeliveriesDeliveryidResponse](https://apis.io/schemas/naive/naive-get-v1-webhooks-id-deliveries-deliveryid-response/)
+- [GetV1WebhooksIdDeliveriesResponse](https://apis.io/schemas/naive/naive-get-v1-webhooks-id-deliveries-response/)
+- [GetV1WebhooksIdResponse](https://apis.io/schemas/naive/naive-get-v1-webhooks-id-response/)
+- [GetV1WebhooksResponse](https://apis.io/schemas/naive/naive-get-v1-webhooks-response/)
+- [PatchV1WebhooksIdResponse](https://apis.io/schemas/naive/naive-patch-v1-webhooks-id-response/)
+- [PostV1WebhooksIdTestResponse](https://apis.io/schemas/naive/naive-post-v1-webhooks-id-test-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Naive Context](https://apis.io/jsonld/naive/naive-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Naïve API Rules](https://apis.io/rules/naive/naive-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Naïve Authentication](https://apis.io/security/naive/naive-authentication/)
+- [Naïve Domain Security](https://apis.io/security/naive/naive-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Naïve Plans Pricing](https://apis.io/plans/naive/naive-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Naïve Rate Limits](https://apis.io/rate-limits/naive/naive-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://usenaive.ai)
+- [Documentation](https://usenaive.ai/docs)
+- [Getting started](https://usenaive.ai/docs/chat/quickstart)
+- [API reference](https://usenaive.ai/docs/api/overview)
+- [Pricing](https://usenaive.ai/pricing)
+- [Sign up](https://app.usenaive.ai/register?next=%2Forchestrator)
+- [Support](https://usenaive.ai/support)
+- [Changelog](https://usenaive.ai/docs/changelog)
+- [Blog](https://usenaive.ai/blogs)
+- [Terms of service](https://usenaive.ai/terms)
+- [Privacy policy](https://usenaive.ai/privacy)
+
+## API Evangelist rating
+
+**Kin Score 64.8** — strong · rubric 0.43.0 · scored 2026-12-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 64.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 47.1 |
+| Developer ergonomics | 69.8 |
+| Access clarity | 59.1 |
+
+**Agent readiness 50.6** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | derived (partial credit) |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 19.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/naive/](https://apis.io/providers/naive/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Naïve: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/naive/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
